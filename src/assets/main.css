@@ -1,0 +1,52 @@
+html,
+body {
+  height: 100%;
+}
+
+
+.form-signin {
+  width: 100%;
+  max-width: 330px;
+  padding: 15px;
+  margin: auto;
+}
+img {
+  object-fit: contain;
+  max-width: 100%;
+}
+
+.primary-image {
+  height: 300px;
+}
+
+.images {
+  height: 150px;
+}
+.login-card {
+  max-width: 420px;
+}
+
+/* 列表裡的小圖 */
+.product-thumb {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+}
+
+/* 細節卡片在大螢幕時跟著捲動、固定在上方 */
+@media (min-width: 992px) {
+  .detail-card {
+    position: sticky;
+    top: 1rem;
+  }
+}
+
+.main-image {
+  height: 260px;
+  object-fit: cover;
+}
+
+.sub-image {
+  height: 80px;
+  object-fit: cover;
+}
